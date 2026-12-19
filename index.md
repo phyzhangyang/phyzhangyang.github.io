@@ -24,11 +24,13 @@ title: 张阳 / Yang Zhang
 - 2007年9月 --- 2011年7月，河南师范大学，学士
 
 ### 软件开发
-- [PhaseTracer](https://github.com/PhaseTracer/PhaseTracer)
-- [GAMBIT](https://github.com/GambitBSM)
-- [EasyScan_HEP](https://github.com/phyzhangyang/EasyScan_HEP)
-- [PTagent](https://github.com/PhenoPack/PTagent)
-- [EasyScan_HEP Agent Skill](https://github.com/Contract-Mediated-Agent/easyscan-skill)
+- [PhaseTracer](https://github.com/PhaseTracer/PhaseTracer)：追踪有限温相结构，计算宇宙学相变性质及引力波谱。
+- [PTagent](https://github.com/Contract-Mediated-Agent/PTagent)：利用 LLM 智能体辅助构建相变计算所需的有限温有效势。
+- **ActionPridictor**：预测宇宙学相变中 bounce action 随温度的变化。
+- **2PAST**：用半解析方法估算两场模型中的 bounce action。
+- [EasyScan_HEP 2](https://github.com/phyzhangyang/EasyScan_HEP)：连接高能物理计算程序，开展新物理模型的参数扫描。
+- [EasyScan_HEP Agent Skill](https://github.com/Contract-Mediated-Agent/easyscan-skill)：辅助生成和检查参数扫描配置。
+- [GAMBIT / ColliderBit](https://github.com/GambitBSM)：新物理模型的全局拟合与对撞机实验约束分析。
 
 ### 科研项目
 - 国家自然科学基金青年科学基金项目，12105248，新物理模型中电弱相变的精确计算与相关唯象学研究，2022年1月---2024年12月，30万，主持
