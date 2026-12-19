@@ -26,8 +26,8 @@ title: 张阳 / Yang Zhang
 ### 软件开发
 - [PhaseTracer](https://github.com/PhaseTracer/PhaseTracer)：追踪有限温相结构，计算宇宙学相变性质及引力波谱。
 - [PTagent](https://github.com/Contract-Mediated-Agent/PTagent)：利用 LLM 智能体辅助构建相变计算所需的有限温有效势。
-- **ActionPridictor**：预测宇宙学相变中 bounce action 随温度的变化。
-- **2PAST**：用半解析方法估算两场模型中的 bounce action。
+- [ActionPredictor](https://github.com/phyzhangyang/ActionPredictor)：预测宇宙学相变中 bounce action 随温度的变化。
+- [2FAST](https://github.com/phyzhangyang/2FAST)：用半解析方法估算两场模型中的 bounce action。
 - [EasyScan_HEP 2](https://github.com/phyzhangyang/EasyScan_HEP)：连接高能物理计算程序，开展新物理模型的参数扫描。
 - [EasyScan_HEP Agent Skill](https://github.com/Contract-Mediated-Agent/easyscan-skill)：辅助生成和检查参数扫描配置。
 - [GAMBIT / ColliderBit](https://github.com/GambitBSM)：新物理模型的全局拟合与对撞机实验约束分析。
