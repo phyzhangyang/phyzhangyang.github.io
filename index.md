@@ -46,6 +46,11 @@ title: 张阳 / Yang Zhang
 
 ### 学术报告
 #### 2026
+* 2026.12.19 **AI in New Physics Electroweak Phase Transition Studies**, [Higgs Potential 2026](https://indico.ihep.ac.cn/event/29309/timetable/?view=standard_inline_minutes)
+* 2026.12.09 **AI与粒子物理宇宙学**（授课），[第四届珠江理论物理冬季学校](https://indico.ihep.ac.cn/event/31307/timetable/?view=standard)
+* 2026.12.04 **PTagent: An LLM-assisted tool for finite-temperature model construction in cosmological phase transitions**, [烟台大学三元名家论坛第1084期](https://www.ytu.edu.cn/info/1035/22218.htm)
+* 2026.10.31 **AI-Assisted Studies of Cosmological Phase Transitions in New Physics Models**, [第七届标准模型及新物理联合研讨会](https://indico.ihep.ac.cn/event/29150/contributions/234052/)
+* 2026.10.18 **PTagent: Constructing Effective Potentials for Cosmological Phase Transitions**, [2026 珠海粒子物理与宇宙学研讨会](https://indico-tdli.sjtu.edu.cn/event/5001/contributions/21933/)
 * 2026.7.16 **Artificial Intelligence in New Physics Electroweak Phase Transition Studies**, [DEEP-IN Seminar](https://ithems.riken.jp/en/events/artificial-intelligence-in-new-physics-electroweak-phase-transition-studies)
 * 2026.7.6~7.13 组织[第四届新物理数值计算与模拟前沿讲习班](https://indico.itp.ac.cn/event/428/)
 * 2026.7.1 **AI在新物理电弱相变研究中的应用**，人工智能赋能物理学科研与教育研讨会
