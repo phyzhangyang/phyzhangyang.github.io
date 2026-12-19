@@ -54,6 +54,7 @@ title: 张阳 / Yang Zhang
 * 2026.7.16 **Artificial Intelligence in New Physics Electroweak Phase Transition Studies**, [DEEP-IN Seminar](https://ithems.riken.jp/en/events/artificial-intelligence-in-new-physics-electroweak-phase-transition-studies)
 * 2026.7.6~7.13 组织[第四届新物理数值计算与模拟前沿讲习班](https://indico.itp.ac.cn/event/428/)
 * 2026.7.1 **AI在新物理电弱相变研究中的应用**，人工智能赋能物理学科研与教育研讨会
+* 2026.5.16 **Impact of Cosmological Phase Transitions on FIMP Dark Matter**, [2026年新物理前沿与交叉科学研讨会（NPhiS 2026）](https://indico.ihep.ac.cn/event/28588/sessions/18392/)
 * 2026.4.17 **Impact of Cosmological Phase Transitions on FIMP Dark Matter**, [TOPAC 2026](https://indico-tdli.sjtu.edu.cn/event/4560/contributions/19730/)
 
 #### 2025
